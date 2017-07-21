@@ -3,4 +3,4 @@
 
 ### Indice
 * Inizializzazione
-* Endpoints
+* [Endpoints](https://github.com/atifovac/FantaParrocchie/wiki/Endpoints)
