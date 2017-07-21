@@ -30,5 +30,6 @@ Una volta assicurato che docker c'è ed è funzionante spostarsi nella cartella 
 1. eseguire il docker del backend
         
         $ docker run -v /home/dsalvatore/.m2:/root/.m2 -p 8080:8080 fantacalcio/core
-
+1. popolare il database
+    utilizzare un tool come postman o restclient per passare il file "fantacalcio/src/main/resources/giocatori.csv" come multipart/form-data in un campo di nome "file" con una POST all'indirizzo "http://localhost:8080/rest/loadData/fromFile/player" 
 A questo punto è possibile fare le chiamate all'indirizzo in [locale](http://localhost:8080)
