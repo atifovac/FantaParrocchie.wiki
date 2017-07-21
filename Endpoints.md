@@ -1,7 +1,7 @@
 # Endpoints
 * [Health check](https://github.com/atifovac/FantaParrocchie/wiki/Health-check)
 * [Giocatori](https://github.com/atifovac/FantaParrocchie/wiki/Giocatori)
-* FantaSquadre
+* [FantaSquadre](https://github.com/atifovac/FantaParrocchie/wiki/FantaSquadre)
 * Utenti
 * Giornate
 * Riepilogo
