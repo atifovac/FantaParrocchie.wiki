@@ -24,5 +24,12 @@
         * String nomeFantaSquadra (se il giocatore è svincolato passare null o stringa vuota o "svincolato")
     * OUTPUT:
         * Player
+* POST /loadData/fromFile/player
+    * permette il caricamento dei giocatori su db da csv
+    * INPUT
+        * MultipartFile file
+    * OUTPUT
+        * int player_inseriti
+    * ATTENZIONE: è una beta, per ora non sovrascrive i giocatori già presenti
 * DELETE /player/{id}
     * permette di cancellare il giocatore con quell'id dal DB
