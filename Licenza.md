@@ -1,0 +1,1 @@
+L'intero software viene distribuito sotto la licenza [wtfpl](http://www.wtfpl.net/)
