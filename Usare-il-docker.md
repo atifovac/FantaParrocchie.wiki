@@ -23,6 +23,9 @@ Una volta assicurato che docker c'è ed è funzionante spostarsi nella cartella 
             
             CREATE DATABASE FantaParrocchieDB
 
+1. creare in jar con maven
+
+        $ mvn install
 1. buildare il docker del backend
 
         $ docker build -t fantacalcio/core:latest .
