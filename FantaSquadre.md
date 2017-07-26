@@ -24,3 +24,4 @@
         * FantaTeam
 * DELETE /fantasquadra/{nome}
     * permette di cancellare la fantasquadra con quel nome dal DB
+* manca la documentazione della chiamata per l'inserimento e la rimozione di un giocatore dalla rosa
