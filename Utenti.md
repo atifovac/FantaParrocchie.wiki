@@ -4,7 +4,7 @@
 * GET /user/
     * restituisce la lista con tutti gli utenti
 
-* PUT /user/
+* POST /user/new
     * inserisce un nuovo utente
     * INPUT
         * String username
@@ -13,14 +13,22 @@
     * OUTPUT
         * Long idUtente
 
-* POST /user/{oldUsername}
+* POST /user/{username}/update
     * esegue l'update delle informazioni dell'utente specificato
     * INPUT
-        * String username
+        * String nuovoUsername
         * String password
         * String email
     * OUTPUT
         * Long idUtente
 
-* DELETE /user/{username}
+* POST /user/{username}/delete
     * cancella l'utente selezionato
+
+* POST /user/login
+    * fa il check per la login
+    * INPUT
+        * String username
+        * String password
+    * OUTPUT
+        * Boolean validità
